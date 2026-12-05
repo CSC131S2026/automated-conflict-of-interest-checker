@@ -6,8 +6,8 @@ End-to-end pipeline for surfacing potential conflicts of interest in Sacramento 
 
 ```bash
 # 1. Download the project
-git clone https://github.com/CSC131S2026/Combined.git
-cd Combined
+git clone https://github.com/CSC131S2026/automated-conflict-of-interest-checker.git
+cd automated-conflict-of-interest-checker
 
 # 2. Create and activate a virtual environment
 python3 -m venv .venv
@@ -20,7 +20,6 @@ python -m pip install -r requirements.txt
 # 4. Start the dashboard
 cd Frontend
 python main.py
-```
 
 On Windows, activate the virtual environment with:
 
